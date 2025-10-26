@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Matter</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>The Universe's Composition</h1>
+        <svg id="pieChart" viewBox="0 0 400 400">
+            <!-- Background stars -->
+            <defs>
+                <radialGradient id="spaceGradient">
+                    <stop offset="0%" style="stop-color:#0a0e27;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#020308;stop-opacity:1" />
+                </radialGradient>
+            </defs>
+
+            <!-- Space background -->
+            <rect width="400" height="400" fill="url(#spaceGradient)"/>
+
+            <!-- Stars -->
+            <circle cx="50" cy="50" r="1" fill="white" opacity="0.8"/>
+            <circle cx="350" cy="80" r="1.5" fill="white" opacity="0.6"/>
+            <circle cx="100" cy="350" r="1" fill="white" opacity="0.7"/>
+            <circle cx="320" cy="320" r="1.2" fill="white" opacity="0.9"/>
+            <circle cx="80" cy="200" r="0.8" fill="white" opacity="0.6"/>
+            <circle cx="370" cy="250" r="1" fill="white" opacity="0.7"/>
+
+            <!-- Pie chart slices -->
+            <!-- Dark Energy 68% -->
+            <a href="dark-energy.html">
+                <path id="darkEnergy" class="slice"
+                      d="M 200,200 L 200,50 A 150,150 0 1,1 47.3,277.1 Z"
+                      fill="rgba(200, 180, 220, 0.8)"
+                      stroke="#6b5b95"
+                      stroke-width="2"/>
+            </a>
+
+            <!-- Dark Matter 27% -->
+            <a href="what-is-dark-matter.html">
+                <path id="darkMatter" class="slice"
+                      d="M 200,200 L 47.3,277.1 A 150,150 0 0,1 140.2,67.3 Z"
+                      fill="rgba(80, 100, 120, 0.8)"
+                      stroke="#4a5d7c"
+                      stroke-width="2"/>
+            </a>
+
+            <!-- Visible Matter 5% -->
+            <a href="evidences.html">
+                <path id="visibleMatter" class="slice"
+                      d="M 200,200 L 140.2,67.3 A 150,150 0 0,1 200,50 Z"
+                      fill="rgba(255, 200, 150, 0.8)"
+                      stroke="#e8aa8b"
+                      stroke-width="2"/>
+            </a>
+
+            <!-- Labels -->
+            <text x="300" y="300" class="label" fill="white" font-size="16">Dark energy</text>
+            <text x="300" y="320" class="percentage" fill="white" font-size="20" font-weight="bold">68%</text>
+
+            <text x="80" y="130" class="label" fill="white" font-size="16">Dark</text>
+            <text x="70" y="150" class="label" fill="white" font-size="16">matter</text>
+            <text x="80" y="175" class="percentage" fill="white" font-size="20" font-weight="bold">27%</text>
+
+            <text x="260" y="80" class="label" fill="white" font-size="16">Visible</text>
+            <text x="260" y="100" class="label" fill="white" font-size="16">matter</text>
+            <text x="280" y="125" class="percentage" fill="white" font-size="20" font-weight="bold">5%</text>
+        </svg>
+
+        <div class="info">
+            <h2>Explore the Mystery of Dark Matter</h2>
+            <p>Click on any section to learn more</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

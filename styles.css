@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #0a0e27, #020308);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+}
+
+.container {
+    text-align: center;
+    max-width: 800px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+#pieChart {
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+
+.slice {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.slice:hover {
+    opacity: 0.8;
+    filter: brightness(1.2);
+    transform: scale(1.02);
+}
+
+.label {
+    font-family: 'Segoe UI', sans-serif;
+    pointer-events: none;
+}
+
+.percentage {
+    pointer-events: none;
+}
+
+.info {
+    margin-top: 50px;
+}
+
+.info h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.info p {
+    font-size: 1.1rem;
+    color: #aaa;
+}
+
+/* Page styles */
+.page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.page-container h1 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+.page-container h2 {
+    font-size: 2rem;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #88aaff;
+}
+
+.page-container p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+.page-container ul {
+    margin-left: 40px;
+    margin-bottom: 20px;
+}
+
+.page-container li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 30px;
+    background: rgba(100, 120, 200, 0.6);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(150, 170, 255, 0.5);
+}
+
+.back-button:hover {
+    background: rgba(120, 140, 220, 0.8);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(100, 120, 200, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .page-container h1 {
+        font-size: 2rem;
+    }
+
+    .page-container h2 {
+        font-size: 1.5rem;
+    }
+
+    .page-container p,
+    .page-container li {
+        font-size: 1rem;
+    }
+}
